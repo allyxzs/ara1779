@@ -1,0 +1,39 @@
+{
+  "incidents": [
+    {
+      "minute": 12,
+      "type": "foul",
+      "decision": "free kick",
+      "distance_m": 14,
+      "angle_deg": 40
+    },
+    {
+      "minute": 34,
+      "type": "foul",
+      "decision": "yellow",
+      "distance_m": 16,
+      "angle_deg": 35
+    },
+    {
+      "minute": 58,
+      "type": "handball",
+      "decision": "penalty",
+      "distance_m": 21,
+      "angle_deg": 25
+    },
+    {
+      "minute": 77,
+      "type": "dissent",
+      "decision": "yellow",
+      "distance_m": 9,
+      "angle_deg": 50
+    },
+    {
+      "minute": 88,
+      "type": "foul",
+      "decision": "red",
+      "distance_m": 13,
+      "angle_deg": 45
+    }
+  ]
+}
